@@ -78,6 +78,23 @@ return {
     },
   },
   {
+    "daliusd/ghlite.nvim",
+    dependencies = { "lewis6991/async.nvim" },
+    opts = { diff_tool = "codediff" },
+    keys = {
+      { "<leader>gvl", "<cmd>GHLitePRList<cr>", desc = "PR list" },
+      { "<leader>gvo", "<cmd>GHLitePRCheckout<cr>", desc = "PR checkout" },
+      { "<leader>gvv", "<cmd>GHLitePRView<cr>", desc = "PR view" },
+      { "<leader>gvd", "<cmd>GHLitePRDiffview<cr>", desc = "PR diff (CodeDiff)" },
+      { "<leader>gvt", "<cmd>GHLitePRToggleFileViewed<cr>", desc = "Toggle file viewed" },
+      { "<leader>gva", "<cmd>GHLitePRAddComment<cr>", mode = { "n", "v" }, desc = "Add comment" },
+      { "<leader>gvc", "<cmd>GHLitePRLoadComments<cr>", desc = "Load comments" },
+      { "<leader>gvr", "<cmd>GHLitePRResolveComment<cr>", desc = "Resolve thread" },
+      { "<leader>gvS", "<cmd>GHLitePRStartReview<cr>", desc = "Start review" },
+      { "<leader>gvs", "<cmd>GHLitePRSubmitReview<cr>", desc = "Submit review" },
+    },
+  },
+  {
     "dnlhc/glance.nvim",
     cmd = "Glance",
     opts = {},
