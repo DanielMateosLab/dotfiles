@@ -35,3 +35,5 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.b.autoformat = false
   end,
 })
+
+require("config.markdown")

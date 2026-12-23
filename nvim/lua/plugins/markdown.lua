@@ -3,6 +3,7 @@ return {
     "MeanderingProgrammer/render-markdown.nvim",
     opts = {
       anti_conceal = { enabled = false },
+      win_options = { conceallevel = { default = 0 } },
       on = {
         render = function(ctx)
           if vim.diagnostic.is_enabled({ bufnr = ctx.buf }) then
