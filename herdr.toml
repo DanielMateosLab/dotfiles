@@ -24,3 +24,6 @@ key = "prefix+shift+o"
 type = "shell"
 command = '~/.config/herdr/tab-to-workspace.sh'
 description = "Mover tab a workspace nuevo"
+
+[experimental]
+kitty_graphics = true
